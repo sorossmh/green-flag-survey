@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>บริษัทคุณ Green Flag แบบไหน? | howtochange</title>
+<meta name="description" content="มาค้นหาไทป์ Green Flag ในบริษัทของคุณกัน! ถ้าเปรียบบริษัทคุณเป็นสัตว์ green flag จะเป็นตัวไหน">
+<meta property="og:title" content="บริษัทคุณ Green Flag แบบไหน?">
+<meta property="og:description" content="มาค้นหาไทป์ Green Flag ในบริษัทของคุณกัน!">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#7ECC71">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="fonts/dbheavent-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dbheavent-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<main id="app">
+
+  <!-- ===================== หน้า 1 : เปิด ===================== -->
+  <section class="screen intro is-active" data-screen="intro" aria-label="หน้าแรก">
+    <img class="intro-logo" src="assets/logo-howtochange.png" alt="howtochange" width="600" height="128">
+    <h1 class="intro-title">
+      <img src="assets/title.webp" alt="บริษัทคุณ Green Flag แบบไหน? มาค้นหาไทป์ Green Flag ในบริษัทของคุณกัน!" width="900" height="677">
+    </h1>
+    <img class="intro-hero" src="assets/capybara.webp" alt="" width="900" height="531">
+    <button class="btn btn-lime btn-big" type="button" data-go="story">เริ่มเลย</button>
+  </section>
+
+  <!-- ===================== หน้า 2 : เกริ่น ===================== -->
+  <section class="screen" data-screen="story" aria-label="เกริ่นนำ">
+    <div class="card">
+      <aside class="card-side" aria-hidden="true">
+        <img class="side-logo" src="assets/logo-howtochange.png" alt="">
+        <img class="side-title" src="assets/title.webp" alt="">
+        <img class="side-hero" src="assets/capybara.webp" alt="">
+      </aside>
+      <div class="card-main">
+      <img class="card-logo" src="assets/logo-howtochange.png" alt="howtochange">
+      <div class="story">
+        <p>เวลาพูดถึง Green Flag เรามักนึกถึงคนที่ใช่ คนที่อยู่ด้วยแล้วสบายใจ ดูแลกันดี และทำให้อยากอยู่ด้วยกันนาน ๆ</p>
+        <p class="story-hl">เราเชื่อว่าในโลกการทำงาน<br>ก็มีบริษัทที่ <span class="gf">Green Flag</span> เหมือนกัน</p>
+        <p>หัวหน้าที่ถามว่าวันนี้เป็นยังไงบ้าง เพื่อนที่พร้อมยื่นมือมาช่วยกันเสมอ สวัสดิการที่ดูแลไปถึงพ่อแม่และลูก หรือวันที่ได้กลับบ้านทันกินข้าวเย็นกับคนที่รัก เรื่องดี ๆ แบบนี้แหละที่ทำให้เราอยากตื่นไปทำงานทุกเช้า</p>
+        <p>ถ้าคุณกำลังทำงานอยู่ในบริษัทที่รู้สึกว่า <b>"ที่นี่แหละ Green Flag"</b> มาเล่าให้เราฟังหน่อยว่าบริษัทของคุณ Green Flag ตรงไหนบ้าง แล้วมาดูกันว่าบริษัทคุณ Green Flag แบบไหน</p>
+      </div>
+      <div class="actions">
+        <button class="btn btn-lime" type="button" data-go="pdpa">ต่อไป</button>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ===================== หน้า 3 : PDPA ===================== -->
+  <section class="screen" data-screen="pdpa" aria-label="ความยินยอม">
+    <div class="card">
+      <aside class="card-side" aria-hidden="true">
+        <img class="side-logo" src="assets/logo-howtochange.png" alt="">
+        <img class="side-title" src="assets/title.webp" alt="">
+        <img class="side-hero" src="assets/capybara.webp" alt="">
+      </aside>
+      <div class="card-main">
+      <div class="progress" data-progress="1"></div>
+      <h2 class="card-title">ก่อนจะเล่าเรื่อง Green Flag<br>ของบริษัทคุณ</h2>
+      <p class="center">ควิซนี้สร้างขึ้นเพื่อสำรวจว่าคนทำงานไทยให้คุณค่ากับอะไรในที่ทำงาน คำตอบของคุณเป็นความลับ และอยู่กับเราอย่างปลอดภัย</p>
+      <label class="check check-boxed">
+        <input type="checkbox" id="pdpaConsent">
+        <span class="check-box" aria-hidden="true"></span>
+        <span>ฉันยินยอมให้เก็บและใช้ข้อมูลส่วนบุคคลตาม <button type="button" class="link" id="openPolicy">นโยบายคุ้มครองข้อมูลส่วนบุคคล (PDPA)</button></span>
+      </label>
+      <p class="err" id="pdpaErr" hidden>กรุณาติ๊กยินยอมก่อนไปต่อนะ</p>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" data-back>ย้อนกลับ</button>
+        <button class="btn btn-lime" type="button" id="pdpaNext">ต่อไป</button>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ===================== หน้า 4 : Demographic ===================== -->
+  <section class="screen" data-screen="demo" aria-label="ข้อมูลเบื้องต้น">
+    <div class="card">
+      <aside class="card-side" aria-hidden="true">
+        <img class="side-logo" src="assets/logo-howtochange.png" alt="">
+        <img class="side-title" src="assets/title.webp" alt="">
+        <img class="side-hero" src="assets/capybara.webp" alt="">
+      </aside>
+      <div class="card-main">
+      <div class="progress" data-progress="2"></div>
+      <h2 class="card-title">ขอรู้จักคุณอีกนิดนะ</h2>
+      <p class="hint">แตะที่ช่องสีเขียวเพื่อเลือกคำตอบ</p>
+
+      <div class="madlib" id="demoForm">
+        <span class="nw">สวัสดี ฉันชื่อ</span>
+        <input class="chip chip-input" id="nickname" type="text" maxlength="30" placeholder="ชื่อเล่น" autocomplete="nickname" aria-label="ชื่อเล่น (ไม่บังคับ)">
+        <span class="nw">อายุ</span>
+        <span class="chip chip-select" data-for="age"><span class="chip-text">เลือก</span><select id="age" aria-label="อายุ"></select></span>
+        <span class="nw">ปี ทำงานอยู่ใน</span>
+        <span class="chip chip-select" data-for="orgType"><span class="chip-text">เลือก</span><select id="orgType" aria-label="ประเภทองค์กร"></select></span>
+        <span class="nw">สาย</span>
+        <span class="chip chip-select" data-for="jobField"><span class="chip-text">เลือก</span><select id="jobField" aria-label="สายงาน"></select></span>
+        <input class="chip chip-input" id="jobFieldOther" type="text" maxlength="60" placeholder="โปรดระบุสายงาน" aria-label="สายงานอื่น ๆ โปรดระบุ" hidden>
+        <span class="nw">และตอนนี้เป็น</span>
+        <span class="chip chip-select" data-for="jobLevel"><span class="chip-text">เลือก</span><select id="jobLevel" aria-label="ระดับงาน"></select></span>
+        <br class="br">
+        <span class="nw">เราทำงานอยู่ที่บริษัท</span>
+        <span class="ac-wrap">
+          <input class="chip chip-input chip-company" id="company" type="text" maxlength="100" placeholder="พิมพ์ชื่อบริษัท" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="acList" aria-label="ชื่อบริษัท">
+          <ul class="ac-list" id="acList" role="listbox" hidden></ul>
+        </span>
+        <br class="br">
+        <span class="nw">ทำงานที่นี่มา</span>
+        <span class="chip chip-select" data-for="tenure"><span class="chip-text">เลือก</span><select id="tenure" aria-label="อายุงาน"></select></span>
+        <span class="nw">แล้ว ออฟฟิศอยู่ที่</span>
+        <span class="chip chip-select" data-for="location"><span class="chip-text">เลือก</span><select id="location" aria-label="ที่ตั้งออฟฟิศ"></select></span>
+        <span class="nw">และมีเพื่อนร่วมงานประมาณ</span>
+        <span class="chip chip-select" data-for="size"><span class="chip-text">เลือก</span><select id="size" aria-label="ขนาดบริษัท"></select></span>
+        <span class="nw">คน</span>
+      </div>
+      <input type="text" id="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="err" id="demoErr" hidden></p>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" data-back>ย้อนกลับ</button>
+        <button class="btn btn-lime" type="button" id="demoNext">ต่อไป</button>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ===================== หน้า 5 : เลือก Green Flag 3 อันดับ ===================== -->
+  <section class="screen" data-screen="rank" aria-label="เลือก Green Flag">
+    <div class="card">
+      <aside class="card-side" aria-hidden="true">
+        <img class="side-logo" src="assets/logo-howtochange.png" alt="">
+        <img class="side-title" src="assets/title.webp" alt="">
+        <img class="side-hero" src="assets/capybara.webp" alt="">
+      </aside>
+      <div class="card-main">
+      <div class="progress" data-progress="3"></div>
+      <div class="madlib madlib-rank">
+        <p>ฉันคิดว่าสิ่งที่ทำให้ <b class="co-name">บริษัทของฉัน</b> Green Flag ที่สุดคือ
+          <button type="button" class="pick" data-tier="1"><span class="pick-n">1</span><span class="pick-text">เลือก Green Flag อันดับ 1</span></button>
+          เพราะเป็นเรื่องที่ทำให้ฉันรู้สึกว่าตัดสินใจไม่ผิดที่เลือกมาทำงานที่นี่</p>
+        <p>รองลงมาคือ
+          <button type="button" class="pick" data-tier="2" disabled><span class="pick-n">2</span><span class="pick-text">เลือก Green Flag อันดับ 2</span></button>
+          ที่ทำให้แต่ละวันที่นี่ดีขึ้นอีกนิด</p>
+        <p>ส่วนอีกเรื่องที่ทำให้ฉันยิ้มได้ทุกครั้งที่นึกถึงคือ
+          <button type="button" class="pick" data-tier="3" disabled><span class="pick-n">3</span><span class="pick-text">เลือก Green Flag อันดับ 3</span></button></p>
+      </div>
+      <p class="note-red">*เลือกข้อที่ใกล้เคียงกับประสบการณ์จริงที่คุณเจอจริงในบริษัทได้เลย</p>
+      <p class="err" id="rankErr" hidden>เลือกให้ครบทั้ง 3 อันดับก่อนนะ</p>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" data-back>ย้อนกลับ</button>
+        <button class="btn btn-lime" type="button" id="rankNext">ต่อไป</button>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ===================== หน้า 6 : เหตุผล + อีเมล ===================== -->
+  <section class="screen" data-screen="story2" aria-label="เล่าเพิ่มเติม">
+    <div class="card">
+      <aside class="card-side" aria-hidden="true">
+        <img class="side-logo" src="assets/logo-howtochange.png" alt="">
+        <img class="side-title" src="assets/title.webp" alt="">
+        <img class="side-hero" src="assets/capybara.webp" alt="">
+      </aside>
+      <div class="card-main">
+      <div class="progress" data-progress="4"></div>
+
+      <div class="chosen" id="chosenTier1"></div>
+
+      <label class="field">
+        <span class="field-label">ที่ฉันยกให้ "<b class="t1-label">…</b>" มาเป็นเรื่องแรก ก็เพราะที่นี่…</span>
+        <textarea id="reason" rows="2" maxlength="800" placeholder="เล่าสั้น ๆ ก็ได้นะ เช่น ช่วงเวลาหนึ่งที่ทำให้ฉันรู้สึกแบบนั้น"></textarea>
+      </label>
+
+      <label class="field">
+        <span class="field-label">และถ้ามีเพื่อนกำลังจะมาสมัครที่นี่ ฉันคงบอกเขาว่า…</span>
+        <textarea id="friend" rows="2" maxlength="500" placeholder="เช่น ที่นี่ทำงานสนุก คนน่ารัก"></textarea>
+      </label>
+
+      <div class="email-box">
+        <p class="email-head">อยากรู้ไหมว่าบริษัทไหน<br><b>Green Flag ที่สุดในไทย?</b></p>
+        <p class="email-sub">บอกอีเมลของคุณไว้หน่อย เราจะส่งผล <b>Top 10</b> ไปให้คุณก่อนใคร พร้อมลุ้น<b>บัตรของขวัญ 20 รางวัล รางวัลละ 200 บาท</b></p>
+        <input type="email" id="email" class="input" placeholder="อีเมลของคุณ" autocomplete="email" inputmode="email" maxlength="120">
+        <label class="check">
+          <input type="checkbox" id="optReport">
+          <span class="check-box" aria-hidden="true"></span>
+          <span>ส่งผล Top 10 และรายงานสรุปให้ฉันทางอีเมล</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" id="optNews">
+          <span class="check-box" aria-hidden="true"></span>
+          <span>ฉันยินดีรับข่าวสารและบทความดี ๆ จาก howtochange</span>
+        </label>
+      </div>
+
+      <p class="err" id="story2Err" hidden></p>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" data-back>ย้อนกลับ</button>
+        <button class="btn btn-lime btn-submit" type="button" id="submitBtn">ไปดูกันว่าบริษัทของคุณ<br>Green Flag ไทป์ไหน</button>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ===================== หน้า 7 : ผลลัพธ์ ===================== -->
+  <section class="screen result" data-screen="result" aria-label="ผลลัพธ์">
+    <div class="result-layout">
+      <p class="result-hi" id="resultHi"></p>
+      <figure class="result-card">
+        <img id="resultImg" src="" alt="">
+      </figure>
+      <div class="result-actions">
+        <a class="btn btn-lime" id="saveBtn" href="#" download>บันทึกรูปผลลัพธ์</a>
+        <button class="btn btn-white" type="button" id="shareBtn">แชร์ให้เพื่อน</button>
+      </div>
+      <div class="result-top3" id="resultTop3"></div>
+      <div class="result-foot">
+        <p class="result-thanks">ขอบคุณที่มาเล่าเรื่อง Green Flag ของบริษัทคุณให้เราฟังนะ 💚</p>
+        <img class="result-logo" src="assets/logo-howtochange.png" alt="howtochange">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== bottom sheet : เลือก attribute ===== -->
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head">
+      <h3 id="sheetTitle">Green Flag อันดับ 1</h3>
+      <button type="button" class="sheet-x" data-close aria-label="ปิด">✕</button>
+    </div>
+    <ul class="sheet-list" id="sheetList"></ul>
+  </div>
+</div>
+
+<!-- ===== modal : นโยบาย PDPA ===== -->
+<div class="sheet" id="policy" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-panel sheet-policy" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
+    <div class="sheet-head">
+      <h3 id="policyTitle">นโยบายคุ้มครองข้อมูลส่วนบุคคล</h3>
+      <button type="button" class="sheet-x" data-close aria-label="ปิด">✕</button>
+    </div>
+    <div class="policy-body">
+      <!-- ⚠️ ก่อนเปิดใช้จริง: แก้ข้อความในวงเล็บ [ ] ให้ครบ และให้ฝ่ายกฎหมาย/DPO ตรวจทาน -->
+      <p>[ชื่อนิติบุคคลผู้ดำเนินการ] ("howtochange" หรือ "เรา") ให้ความสำคัญกับข้อมูลส่วนบุคคลของคุณ และเก็บข้อมูลตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)</p>
+      <h4>1. ข้อมูลที่เราเก็บ</h4>
+      <ul>
+        <li>ชื่อเล่น (ถ้ากรอก) ช่วงอายุ ประเภทองค์กร สายงาน ระดับงาน ชื่อบริษัท อายุงาน จังหวัดที่ทำงาน และขนาดบริษัท</li>
+        <li>คำตอบเรื่อง Green Flag ที่คุณเลือก และข้อความที่คุณเล่าเพิ่มเติม</li>
+        <li>อีเมล (ถ้ากรอก) และความยินยอมรับข่าวสาร</li>
+      </ul>
+      <h4>2. วัตถุประสงค์</h4>
+      <ul>
+        <li>วิเคราะห์ภาพรวมว่าคนทำงานไทยให้คุณค่ากับอะไรในที่ทำงาน และจัดอันดับบริษัทในแต่ละด้าน โดยเผยแพร่เป็นข้อมูลภาพรวมเท่านั้น ไม่ระบุตัวบุคคล</li>
+        <li>ส่งผลสรุป Top 10 และรายงานทางอีเมล และติดต่อผู้โชคดีที่ได้รับบัตรของขวัญ (เฉพาะผู้ที่กรอกอีเมล)</li>
+        <li>ส่งข่าวสารและบทความจาก howtochange (เฉพาะผู้ที่ติ๊กยินยอม)</li>
+      </ul>
+      <h4>3. การเปิดเผยข้อมูล</h4>
+      <p>เราไม่ขายหรือส่งต่อข้อมูลที่ระบุตัวคุณได้ให้บริษัทที่คุณทำงานอยู่หรือบุคคลอื่น ข้อความที่คุณเล่าอาจถูกยกตัวอย่างในรายงานโดยตัดข้อมูลที่ระบุตัวตนออก</p>
+      <h4>4. ระยะเวลาเก็บรักษา</h4>
+      <p>เราเก็บข้อมูลไม่เกิน [12 เดือน] นับจากวันปิดแบบสำรวจ จากนั้นจะลบหรือทำให้ไม่สามารถระบุตัวตนได้ อีเมลสำหรับรับข่าวสารจะเก็บจนกว่าคุณจะขอยกเลิก</p>
+      <h4>5. สิทธิของคุณ</h4>
+      <p>คุณมีสิทธิขอเข้าถึง แก้ไข ลบ ระงับการใช้ หรือถอนความยินยอมได้ตลอดเวลา โดยติดต่อ [อีเมลติดต่อ / DPO]</p>
+      <p class="muted">ปรับปรุงล่าสุด: [วันที่]</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="companies.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
