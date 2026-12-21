@@ -1,9 +1,9 @@
 /* Green Flag Survey — CI จากไฟล์ออกแบบ + ฟอนต์ DB Heavent
    โครงสร้าง: มือถือ (ค่าเริ่มต้น) / คอมพิวเตอร์ (@media min-width:900px) */
 
-@font-face{font-family:"DB Heavent";src:url(fonts/dbheavent-regular.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"DB Heavent";src:url(fonts/dbheavent-medium.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"DB Heavent";src:url(fonts/dbheavent-bold.woff2) format("woff2");font-weight:600 800;font-display:swap}
+@font-face{font-family:"DB Heavent";src:url(dbheavent-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DB Heavent";src:url(dbheavent-medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"DB Heavent";src:url(dbheavent-bold.woff2) format("woff2");font-weight:600 800;font-display:swap}
 
 :root{
   --green:#7ECC71;
@@ -30,7 +30,7 @@ button,input,textarea,select{font-family:inherit}
 b,strong{font-weight:700}
 
 /* ---------- พื้นหลัง ---------- */
-.bg{position:fixed;inset:0;z-index:-1;background:var(--green) url(assets/bg.jpg) center bottom / cover no-repeat}
+.bg{position:fixed;inset:0;z-index:-1;background:var(--green) url(bg.jpg) center bottom / cover no-repeat}
 
 /* ---------- screens ---------- */
 #app{min-height:100vh;min-height:100dvh}
@@ -266,7 +266,7 @@ textarea:focus,.input:focus{border-color:var(--green-2);background:#fff}
   }
   .card-side{
     display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;
-    background:var(--green) url(assets/bg.jpg) 30% bottom / auto 100% no-repeat;padding:28px 22px 0;position:relative;
+    background:var(--green) url(bg.jpg) 30% bottom / auto 100% no-repeat;padding:28px 22px 0;position:relative;
   }
   .side-logo{width:120px}
   .side-title{width:min(100%,300px)}
