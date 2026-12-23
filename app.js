@@ -274,13 +274,20 @@
   }
   const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   $("#email").addEventListener("input", () => $("#email").classList.remove("invalid"));
+  ["reason", "friend"].forEach(id => $("#" + id).addEventListener("input", () => {
+    $("#" + id).classList.remove("invalid");
+    const err = $("#story2Err");
+    if (!err.hidden && !$("#reason").classList.contains("invalid") && !$("#friend").classList.contains("invalid") && err.textContent.startsWith("เล่า")) err.hidden = true;
+  }));
 
   $("#submitBtn").addEventListener("click", async () => {
     const email = $("#email").value.trim();
     const optReport = $("#optReport").checked, optNews = $("#optNews").checked;
     const err = $("#story2Err");
     let msg = "";
-    if (CFG.REQUIRE_REASON && !$("#reason").value.trim()) msg = "เล่าเหตุผลสั้น ๆ ให้เราฟังหน่อยนะ";
+    const emptyOpen = ["reason", "friend"].filter(id => $("#" + id).value.trim().length < 2);
+    emptyOpen.forEach(id => $("#" + id).classList.add("invalid"));
+    if (emptyOpen.length) msg = "เล่าให้เราฟังอีกนิดนะ ช่องสีแดงยังว่างอยู่";
     else if (email && !emailRe.test(email)) msg = "รูปแบบอีเมลยังไม่ถูกต้อง";
     else if (!email && (optReport || optNews)) msg = "กรอกอีเมลด้วยนะ เราจะได้ส่งผลให้คุณได้";
     if (msg) { err.textContent = msg; err.hidden = false; if (msg.includes("อีเมล")) $("#email").classList.add("invalid"); return; }

@@ -196,11 +196,10 @@ textarea,.input{
   resize:vertical;color:var(--ink);outline:none;line-height:1.25;
 }
 textarea:focus,.input:focus{border-color:var(--green-2);background:#fff}
-.input.invalid{border-color:var(--red)}
+.input.invalid,textarea.invalid{border-color:var(--red);background:#FFF6F6}
 .email-box{background:#DFF5D9;border-radius:18px;padding:10px 14px 12px;margin-top:4px}
 .email-head{text-align:center;margin:0;font-size:19px;line-height:1.15}
 .email-head b{font-size:23px;color:var(--deep)}
-.email-head br{display:none}
 .email-sub{text-align:center;font-size:17px;margin:2px 0 8px;line-height:1.2}
 .email-box .input{background:#fff;margin-bottom:2px;padding:6px 12px}
 .email-box .check{font-size:18px;margin-top:6px}
