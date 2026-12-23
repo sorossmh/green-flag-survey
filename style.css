@@ -312,3 +312,6 @@ textarea:focus,.input:focus{border-color:var(--green-2);background:#fff}
   .side-hero{width:min(100%,220px)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.policy-note{background:#FFF8E1;border-radius:10px;padding:6px 10px;margin:8px 0 0;font-size:18px}
+.policy-contact{font-style:normal;background:#F3FBF1;border-radius:12px;padding:10px 14px;margin-top:4px}
+.policy-contact a{color:var(--green-2);font-weight:700}
